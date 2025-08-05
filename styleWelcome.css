@@ -1,0 +1,141 @@
+nav {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    height: 60px;
+    margin: auto;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: auto;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.title {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+body {
+    background-color: rgb(245, 237, 237);
+}
+
+.container {
+    display: flex;
+    background-color: white;
+    justify-content: center;
+    border: 1px solid gray;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    width: 370px;
+    height: 400px;
+    margin: 5px auto;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.container:hover {
+    background-color: whitesmoke;
+}
+
+.items {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.items h3 {
+    color: gray;
+    font-size: medium;
+    font-weight: 100;
+    margin: 5px 0;
+}
+
+.items input[type="email"], input[type="password"] {
+    padding: 5px;
+    margin: 10px;
+    border: 1px solid gray;
+    width: 300px;
+    border-radius: 6px;
+}
+
+.g-logo {
+    height: 20px;
+    width: 20px;
+}
+
+.checkbox {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  font-size: 14px;
+}
+
+.checkbox label {
+  display: flex;
+  align-items: center;
+  gap: 5px; 
+  margin: 0;
+}
+
+.checkbox input[type="checkbox"] {
+  margin: 0; 
+}
+
+
+button {
+    width: 300px;
+    margin: 13px;
+    height: auto;
+    padding: 6px;
+    border-radius: 6px;
+}
+
+.submit {
+    color: white;
+    background-color: rgb(87, 87, 236);
+    border: 1px solid rgb(87, 87, 236);
+}
+
+.submit:hover {
+    background-color: blue;
+}
+
+.sign-in {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid gray;
+    background-color: white;
+}
+
+.sign-up h3 {
+    text-align: center;
+    margin-left: 50px;
+}
+
+a:hover {
+    color: rgb(95, 157, 185);
+}
+
+.sign-in:hover {
+    background-color: rgb(223, 214, 214);
+}
+
+input:focus {
+    background-color: rgb(235, 239, 241);
+}
+
+input:hover {
+    background-color: rgb(218, 218, 213);
+}
